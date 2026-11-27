@@ -1,0 +1,137 @@
+/* Importar fuente moderna de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --pink-primary: #e83e8c;
+    --pink-hover: #d63384;
+    --pink-soft: #fce8f1;
+    --pink-pastel: #fff5f8;
+    --pink-gradient: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+    --text-dark: #2d3436;
+    --text-muted: #636e72;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--pink-pastel);
+    color: var(--text-dark);
+}
+
+/* Barra de Navegación con degradado Pink Care */
+.navbar-pink {
+    background: var(--pink-gradient);
+    box-shadow: 0 4px 15px rgba(232, 62, 140, 0.2);
+}
+
+.navbar-pink .navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    font-size: 1.35rem;
+}
+
+.navbar-pink .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    padding: 8px 14px !important;
+}
+
+.navbar-pink .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff !important;
+    transform: translateY(-1px);
+}
+
+/* Botones personalizados */
+.btn-pink {
+    background: var(--pink-gradient);
+    color: #ffffff;
+    border: none;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 10px 20px;
+    box-shadow: 0 4px 10px rgba(232, 62, 140, 0.25);
+    transition: all 0.3s ease;
+}
+
+.btn-pink:hover {
+    background: linear-gradient(135deg, #e83e8c 0%, #ff5e9c 100%);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(232, 62, 140, 0.35);
+}
+
+.text-pink {
+    color: var(--pink-primary) !important;
+}
+
+.bg-pink-soft {
+    background-color: var(--pink-soft) !important;
+    color: var(--pink-primary) !important;
+}
+
+/* Tarjetas (Cards) */
+.card-pink {
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-pink:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(232, 62, 140, 0.1);
+}
+
+/* Banner de Bienvenida en Inicio */
+.hero-pink {
+    background: linear-gradient(135deg, #ffffff 0%, #ffe6f0 100%);
+    border-left: 6px solid var(--pink-primary);
+    border-radius: 16px;
+}
+
+/* Tablas del Inventario */
+.table-pink thead {
+    background-color: var(--pink-soft);
+    color: var(--pink-primary);
+}
+
+.table-pink thead th {
+    border-bottom: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    padding: 14px;
+}
+
+.table-pink tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table-pink tbody tr:hover {
+    background-color: #fff9fb;
+}
+
+/* Miniatura de imagen de producto */
+.img-producto {
+    width: 52px;
+    height: 52px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid var(--pink-soft);
+}
+
+/* Inputs del Formulario */
+.form-control:focus {
+    border-color: #ff7eb3;
+    box-shadow: 0 0 0 0.25rem rgba(232, 62, 140, 0.15);
+}
+
+/* Footer */
+.footer-pink {
+    background-color: #ffffff;
+    border-top: 1px solid #f8d7e6;
+}
