@@ -6,6 +6,9 @@ $textos = array(
     'marca_guardada'       => 'Marca guardada correctamente.',
     'marca_actualizada'    => 'Marca actualizada correctamente.',
     'marca_eliminada'      => 'Marca eliminada correctamente.',
+    'venta_guardada'       => 'Venta guardada correctamente.',
+    'venta_actualizada'    => 'Venta actualizada correctamente.',
+    'venta_eliminada'      => 'Venta eliminada correctamente.',
 );
 ?>
 

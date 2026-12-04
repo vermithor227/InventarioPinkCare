@@ -31,6 +31,18 @@ class Producto {
         }
     }
 
+
+    public function TraerProductosVenta() {
+        try {
+            $sql = "SELECT p.id, p.nombre, m.nombre as marca, p.precio, p.cantidad FROM
+            productos p JOIN marca m ON p.marca = m.id";
+            $consulta = $this->pdo->prepare($sql);
+            $consulta->execute();
+            return $consulta->fetchAll(PDO::FETCH_ASSOC);
+        } catch (Exception $e) {
+            die($e->getMessage());
+        }
+    }
     public function TraerPorId($id) {
         try {
             $sql = "SELECT * FROM productos WHERE id = ?";
