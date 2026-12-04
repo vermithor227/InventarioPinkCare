@@ -13,6 +13,7 @@
                     <th>ID</th>
                     <th>Fecha</th>
                     <th>Valor Total</th>
+                    <th class="text-end">Acciones</th>
                 </tr>
             </thead>
 
@@ -23,11 +24,16 @@
                             <td><?= $venta->id ?></td>
                             <td><?= date('d/m/Y', strtotime($venta->fecha)) ?></td>
                             <td class="text-success fw-bold">$<?= number_format($venta->valor_total, 0, ',', '.') ?></td>
+                            <td class="text-end">
+                                <a href="?c=venta&a=detalle&id=<?= $venta->id ?>" class="btn btn-sm btn-outline-primary" title="Ver detalle">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                            </td>
                         </tr>
                     <?php endforeach; ?>
                 <?php else : ?>
                     <tr>
-                        <td colspan="3" class="text-center text-muted py-4">No hay ventas registradas</td>
+                        <td colspan="4" class="text-center text-muted py-4">No hay ventas registradas</td>
                     </tr>
                 <?php endif; ?>
             </tbody>

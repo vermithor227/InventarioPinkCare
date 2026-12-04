@@ -42,4 +42,19 @@ public function RegistrarVenta(){
         echo json_encode(['ok'=>false, 'mensaje'=>'Error al registrar venta']);
     }
 }
+
+public function Detalle() {
+    $id = $_GET['id'] ?? 0;
+    $venta = $this->modelo->TraerPorId($id);
+
+    if (!$venta) {
+        header('location:?c=venta&a=MostrarTodo');
+        exit;
+    }
+
+    $detalle = $this->modelo->TraerDetalle($id);
+    require "Vistas/plantilla/encabezado.php";
+    require "Vistas/ventas/detalle.php";
+    require "Vistas/plantilla/pie.php";
+}
 }
